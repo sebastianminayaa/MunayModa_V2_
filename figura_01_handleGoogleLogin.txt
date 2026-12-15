@@ -1,0 +1,1 @@
+Figura 1. Función handleGoogleLogin() – autenticación con Google mediante Supabase. La función comprueba que exista el cliente de Supabase, inicia el acceso OAuth con Google y muestra una notificación si ocurre un error. Ubicación funcional: Front (JavaScript).

@@ -1,0 +1,1 @@
+Figura 6. Funciones renderAdminProveedoresView() y handleCreateProveedorSubmit() – gestión de proveedores. La primera presenta la lista de proveedores registrados; la segunda recoge los datos del formulario y prepara el nuevo registro de proveedor con su RUC, correo, teléfono y distrito. Ubicación funcional: Front (JavaScript).

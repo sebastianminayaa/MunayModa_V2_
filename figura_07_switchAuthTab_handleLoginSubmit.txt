@@ -1,0 +1,1 @@
+Figura 7. Funciones switchAuthTab() y handleLoginSubmit() – control de pestañas e inicio de sesión con Supabase. La primera alterna visualmente entre los formularios de acceso y registro de clientes, mientras que la segunda valida las credenciales ingresadas mediante Supabase Auth y muestra notificaciones de estado. Ubicación funcional: Front (JavaScript).

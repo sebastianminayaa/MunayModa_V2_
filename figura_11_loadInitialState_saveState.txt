@@ -1,0 +1,1 @@
+Figura 11. Funciones loadInitialState() y saveState() – persistencia local y sincronización en la nube. La primera recupera el estado guardado en LocalStorage o carga los datos predeterminados, mientras que la segunda almacena los cambios localmente y los sincroniza con las tablas de Supabase mediante operaciones upsert. Ubicación funcional: Front (JavaScript).

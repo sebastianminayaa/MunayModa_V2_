@@ -1,0 +1,1 @@
+Figura 9. Objeto defaultData – estructura inicial de datos de la aplicación. Define los valores predeterminados del usuario visitante, proveedores asociados, categorías principales y el catálogo base de vestuarios con sus precios, tallas y stock. Ubicación funcional: Front (JavaScript).

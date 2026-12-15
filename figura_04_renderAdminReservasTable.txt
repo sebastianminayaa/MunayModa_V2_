@@ -1,0 +1,1 @@
+Figura 4. Función renderAdminReservasTable() – visualización de reservas en administración. La función recorre las órdenes almacenadas y genera las filas de la tabla administrativa con datos como identificador, cliente, vestuario, proveedor y distrito. Ubicación funcional: Front (JavaScript).

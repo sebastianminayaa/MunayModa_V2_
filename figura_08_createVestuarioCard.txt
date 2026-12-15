@@ -1,0 +1,1 @@
+Figura 8. Función createVestuarioCard() – generación dinámica de tarjetas de catálogo. Construye la estructura visual de cada prenda mostrando su imagen con respaldo SVG, talla, etiqueta de destacado y disponibilidad de stock en tiempo real. Ubicación funcional: Front (JavaScript).

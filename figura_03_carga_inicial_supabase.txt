@@ -1,0 +1,1 @@
+Figura 3. Carga inicial de información desde Supabase. El bloque se ejecuta durante la carga de la página, consulta los registros de las tablas vestuarios y ordenes y almacena los datos obtenidos en el estado de la aplicación. Ubicación funcional: Front (JavaScript).

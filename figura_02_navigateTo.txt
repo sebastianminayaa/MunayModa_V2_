@@ -1,0 +1,1 @@
+Figura 2. Función navigateTo(viewId) – control de navegación y acceso a reservas. La función consulta el rol y el estado de sesión del usuario; si una persona no ha iniciado sesión e intenta acceder al formulario de reserva, la redirige al inicio de sesión. Ubicación funcional: Front (JavaScript).

@@ -1,0 +1,1 @@
+Figura 5. Función calculateBookingFees() – preparación del cálculo de importes de reserva. El fragmento obtiene el identificador del vestuario seleccionado, localiza el elemento correspondiente y lee el tipo de operación elegido (alquiler o compra) para continuar con el cálculo. Ubicación funcional: Front (JavaScript).
